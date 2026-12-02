@@ -23,7 +23,7 @@ Each image gets one status:
 
 The report also lists missing schema.org accessibility metadata, conformance statements and pages without a language.
 
-Exit code: `0` nothing to look at, `1` something to look at, `2` error.
+Exit code: `0` nothing to look at, `1` something to look at, `2` error or incomplete. Incomplete means that part of the reading order is missing from the file or is not XHTML (`complete: false`, listed in `files_not_found` and `spine_not_read`). The rest is still reported.
 
 ## Limits
 
